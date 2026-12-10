@@ -1,19 +1,20 @@
 <a name="top"></a>
 <div align="center">
 
-<a href="https://vandana-portfolio-navy.vercel.app"><img src="assets/hero.svg" width="100%" alt="Vandana N.S — AI Engineer, GenAI Guardrails, Data & BI Architect. Open to UAE roles."/></a>
+<a href="https://vandana-portfolio-navy.vercel.app">
+  <img src="./assets/hero-banner.svg" width="100%" alt="VANDANA.NS — Deterministic AI, Analytics & Guardrails Lab" />
+</a>
 
 <br/>
 
-<a href="https://vandana-portfolio-navy.vercel.app"><img src="assets/btn-portfolio.svg" height="48" alt="3D Portfolio"/></a>
-<a href="https://github.com/NS-Vandana?tab=repositories"><img src="assets/btn-github.svg" height="48" alt="GitHub Repos"/></a>
-<a href="https://www.linkedin.com/in/vandana-ns/"><img src="assets/btn-linkedin.svg" height="48" alt="LinkedIn"/></a>
-
 <p>
-<a href="https://github.com/NS-Vandana"><img src="https://img.shields.io/badge/GitHub-NS--Vandana-09101F?style=for-the-badge&logo=github&logoColor=10B981&labelColor=050811" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/vandana-ns/"><img src="https://img.shields.io/badge/LinkedIn-vandana--ns-09101F?style=for-the-badge&logo=linkedin&logoColor=F59E0B&labelColor=050811" alt="LinkedIn"/></a>
-<a href="https://vandana-portfolio-navy.vercel.app"><img src="https://img.shields.io/badge/3D_Portfolio-Live_Showcase-09101F?style=for-the-badge&logo=vercel&logoColor=10B981&labelColor=050811" alt="3D Portfolio"/></a>
-<a href="https://github.com/NS-Vandana/sentinel-agents"><img src="https://img.shields.io/badge/Flagship-Sentinel--Agents_(9.25ms)-09101F?style=for-the-badge&logo=python&logoColor=F59E0B&labelColor=050811" alt="Sentinel Agents"/></a>
+  <a href="https://vandana-portfolio-navy.vercel.app"><img src="https://img.shields.io/badge/3D_Portfolio-Live_Showcase-09101F?style=for-the-badge&logo=vercel&logoColor=10B981&labelColor=050811" alt="3D Portfolio"/></a>
+  &nbsp;
+  <a href="https://github.com/NS-Vandana/sentinel-agents"><img src="https://img.shields.io/badge/Flagship-Sentinel--Agents_(9.25ms)-09101F?style=for-the-badge&logo=python&logoColor=F59E0B&labelColor=050811" alt="Sentinel Agents"/></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/vandana-ns/"><img src="https://img.shields.io/badge/LinkedIn-vandana--ns-09101F?style=for-the-badge&logo=linkedin&logoColor=10B981&labelColor=050811" alt="LinkedIn"/></a>
+  &nbsp;
+  <a href="https://github.com/NS-Vandana?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore_All-09101F?style=for-the-badge&logo=github&logoColor=F59E0B&labelColor=050811" alt="GitHub Repos"/></a>
 </p>
 
 <code>[ <a href="#about">01. About</a> ]</code> &nbsp;·&nbsp;
@@ -24,12 +25,17 @@
 
 <br/><br/>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="./assets/divider-cyber.svg" width="100%" alt="" />
 
 </div>
 
 <a name="about"></a>
-<img src="assets/sec-about.svg" width="100%" alt="About"/>
+
+### `01 // PROFILE & ENGINEERING THESIS`
+
+<img src="./assets/identity-card.svg" width="100%" alt="DATA THAT HOLDS UP — FROM MODEL TO DASHBOARD. — Vandana N.S" />
+
+<br/>
 
 > **`ENGINEERING THESIS`** — Most enterprise AI deployments stall in production not from weak foundation models, but from unbounded tool execution, silent schema drift, and unverified outputs. I build **deterministic control planes around LLMs**, **verifiable temporal RAG pipelines**, and **decision-grade BI suites** that hold up under enterprise governance.
 
@@ -45,15 +51,17 @@ Today I focus on **deterministic runtime guardrails**, **process-level agent eva
 | ⚡ **Availability** | **Immediate joiner** · Open to UAE employment-visa sponsorship |
 | 🗣️ **Languages** | English · Hindi · Telugu · Kannada |
 
-<img src="assets/numbers.svg" width="100%" alt="Numbers from the work: 250,000+ data points, 40% accuracy gain, 99.9% uptime, 95% defect traceability, 35% fewer defects, 22% less rework"/>
+<br/>
 
-<a name="skills"></a>
-<img src="assets/skills.svg" width="100%" alt="Skills & Technologies: Python/AST, Power BI, DuckDB/SQL, Qdrant/RAG, n8n, GenAI/RLHF"/>
+<img src="./assets/tech-arsenal.svg" width="100%" alt="MY TECHNICAL ARSENAL — Verified AI, BI, Cloud & Certification Stack" />
 
----
+<br/>
+
+<img src="./assets/divider-cyber.svg" width="100%" alt="" />
 
 <a name="flagships"></a>
-<img src="assets/sec-projects.svg" width="100%" alt="Flagship Systems"/>
+
+### `02 // FLAGSHIP SYSTEMS & VERIFIED TELEMETRY`
 
 | System | Architecture & Core Mechanism | Verified Telemetry & CI Proof |
 | :--- | :--- | :--- |
@@ -65,20 +73,43 @@ Today I focus on **deterministic runtime guardrails**, **process-level agent eva
 | [**`3D Portfolio + Ask AI`**](https://vandana-portfolio-navy.vercel.app)<br><sub>*Interactive Recruiter Showcase*</sub> | Synced desktop/mobile 3D scrollytelling showcase ([`Repository ↗`](https://github.com/NS-Vandana/vandana-portfolio)) with role-tailored CVs and serverless **Ask Vandana** RAG recruiter assistant. | • Live production deployment on `Vercel`<br>• Grounded technical knowledge base<br>• Custom `.webm` avatar rig |
 
 <table>
-<tr>
-<td width="50%"><a href="https://github.com/NS-Vandana/agent-boundary-gate"><img src="assets/project-01.svg" width="100%" alt="BoundaryCheck v2.0"/></a></td>
-<td width="50%"><a href="https://vandana-portfolio-navy.vercel.app"><img src="assets/project-02.svg" width="100%" alt="3D Portfolio + Ask AI"/></a></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/NS-Vandana/Agentic-Bi-Engine"><img src="assets/project-03.svg" width="100%" alt="Agentic-BI-Engine"/></a></td>
-<td width="50%"><a href="https://github.com/NS-Vandana/dubai-property-dashboard"><img src="assets/project-04.svg" width="100%" alt="Dubai DLD & UAE n8n"/></a></td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/NS-Vandana/sentinel-agents">
+        <img src="./assets/project-previews/01-sentinel-agents.gif" width="100%" alt="01 — Sentinel Agents Verification & Benchmark Preview" />
+      </a>
+      <br/><sub><code>01 // SENTINEL-AGENTS · 9.25 MS RUNTIME GOVERNANCE HARNESS</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/NS-Vandana/Q-Harness">
+        <img src="./assets/project-previews/02-q-harness.png" width="100%" alt="02 — Q-Harness Post-Quantum AI Agent Governance Console" />
+      </a>
+      <br/><sub><code>02 // Q-HARNESS · NIST FIPS 203/204 POST-QUANTUM RUNTIME</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/NS-Vandana/Enterprise-RAG-Chatbot">
+        <img src="./assets/project-previews/03-enterprise-rag.svg" width="100%" alt="03 — Verifiable Temporal Enterprise RAG v2.0 Architecture" />
+      </a>
+      <br/><sub><code>03 // ENTERPRISE-RAG-CHATBOT v2.0 · BITEMPORAL RAGAS GATES</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://agentic-bi-engine.streamlit.app">
+        <img src="./assets/project-previews/04-agentic-bi.svg" width="100%" alt="04 — Agentic BI Engine Autonomous Port SLA Intelligence" />
+      </a>
+      <br/><sub><code>04 // AGENTIC-BI-ENGINE · &lt;5 MS DUCKDB + GROQ LPU</code></sub>
+    </td>
+  </tr>
 </table>
 
----
+<br/>
+
+<img src="./assets/divider-cyber.svg" width="100%" alt="" />
 
 <a name="guardrails"></a>
-<img src="assets/sec-guard.svg" width="100%" alt="Deterministic AI Guardrails"/>
+
+### `03 // UNIFIED AGENTIC CONTROL PLANE`
 
 Nine composable open-source gates that make AI agents **predictable by construction**—enforced deterministically at runtime and in CI with zero LLM in the loop.
 
@@ -94,10 +125,13 @@ Nine composable open-source gates that make AI agents **predictable by construct
 | [**`prompt-diff-eval`**](https://github.com/NS-Vandana/prompt-diff-eval) | <kbd>Eval / CI</kbd> | Automated CI regression gate for LLM prompts and `CLAUDE.md` policy instructions |
 | [**`n8n-audit-lint`**](https://github.com/NS-Vandana/n8n-audit-lint) | <kbd>Workflow CI</kbd> | Static security, credential hygiene, and reliability linter for n8n workflow JSON |
 
----
+<br/>
+
+<img src="./assets/divider-cyber.svg" width="100%" alt="" />
 
 <a name="uae--bi"></a>
-<img src="assets/sec-uae.svg" width="100%" alt="Built for the UAE Market"/>
+
+### `04 // UAE REGULATORY AUTOMATIONS & ENTERPRISE BI`
 
 | Workflow / System | Domain Impact & Deterministic Controls | Stack |
 | :--- | :--- | :--- |
@@ -108,24 +142,33 @@ Nine composable open-source gates that make AI agents **predictable by construct
 | [**Executive BI & Risk Dashboards**](https://github.com/NS-Vandana/Sales-Dashboard) | Interactive revenue & transaction analytics ([`Sales-Dashboard`](https://github.com/NS-Vandana/Sales-Dashboard)), real-time credit risk telemetry ([`CrediShield-AI`](https://github.com/NS-Vandana/CrediShield-AI)), and causal churn uplift modeling ([`customer-churn-rfm-analytics`](https://github.com/NS-Vandana/customer-churn-rfm-analytics)). | <kbd>TypeScript</kbd> <kbd>Power BI</kbd> <kbd>SHAP</kbd> |
 
 <table>
-<tr>
-<td width="33%"><a href="https://vandana-portfolio-navy.vercel.app"><img src="assets/screens/n8n-lead-ejari.jpg" width="100%" alt="UAE Real Estate Lead Qualifier and Ejari Validator, n8n + Gemini Vision"/></a></td>
-<td width="33%"><a href="https://vandana-portfolio-navy.vercel.app"><img src="assets/screens/n8n-fta-vat.jpg" width="100%" alt="FTA VAT Tax Invoice Compliance Auditor, n8n + Gemini"/></a></td>
-<td width="33%"><a href="https://vandana-portfolio-navy.vercel.app"><img src="assets/screens/n8n-mohre.jpg" width="100%" alt="MoHRE Visa and Labor Card Compliance Tracker, n8n + Gemini"/></a></td>
-</tr>
-<tr>
-<td align="center"><sub><code>01 // Lead Qualifier &amp; Ejari Validator</code></sub></td>
-<td align="center"><sub><code>02 // FTA VAT Invoice Auditor</code></sub></td>
-<td align="center"><sub><code>03 // MoHRE Visa &amp; Labor Tracker</code></sub></td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://vandana-portfolio-navy.vercel.app">
+        <img src="./assets/project-previews/08-uae-n8n-suite.svg" width="100%" alt="UAE Business Process Automation Suite in n8n & Gemini Vision" />
+      </a>
+      <br/><sub><code>01 // UAE COMPLIANCE & OPS N8N SUITE (EJARI · FTA VAT · MOHRE)</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/NS-Vandana/Sales-Dashboard">
+        <img src="./assets/project-previews/06-bi-dashboards.gif" width="100%" alt="Executive Sales Analytics & Ping Compliance Dashboards" />
+      </a>
+      <br/><sub><code>02 // EXECUTIVE BI & RBAC OPERATIONS DASHBOARDS</code></sub>
+    </td>
+  </tr>
 </table>
 
-<sub>Interactive pipeline architectures live on my <a href="https://vandana-portfolio-navy.vercel.app"><strong>3D portfolio</strong></a>.</sub>
+<br/>
 
----
+<img src="./assets/divider-cyber.svg" width="100%" alt="" />
 
 <a name="credentials"></a>
-<img src="assets/sec-cred.svg" width="100%" alt="Education and Certifications"/>
+
+### `05 // EDUCATION & VERIFIED CREDENTIALS`
+
+<img src="./assets/achievements-bar.svg" width="100%" alt="Verified Certifications: Google AI, Dubai Future Foundation, Microsoft Power BI, IIITB, AWS" />
+
+<br/>
 
 | Credential | Details |
 | :--- | :--- |
@@ -140,20 +183,20 @@ Nine composable open-source gates that make AI agents **predictable by construct
 
 <br/>
 
-<a href="https://www.linkedin.com/in/vandana-ns/"><img src="assets/cta.svg" width="100%" alt="Open to AI & BI roles in Dubai & Abu Dhabi, UAE. Connect."/></a>
-
-<sub>© 2026 Vandana N.S • NS-Vandana</sub>
-
-<code>[ <a href="https://github.com/NS-Vandana">GitHub</a> ]</code> &nbsp;·&nbsp;
-<code>[ <a href="https://www.linkedin.com/in/vandana-ns/">LinkedIn</a> ]</code> &nbsp;·&nbsp;
-<code>[ <a href="https://vandana-portfolio-navy.vercel.app">3D Portfolio</a> ]</code> &nbsp;·&nbsp;
-<code>[ <a href="#flagships">Flagships</a> ]</code> &nbsp;·&nbsp;
-<code>[ <a href="#guardrails">Control Plane</a> ]</code> &nbsp;·&nbsp;
-<code>[ <a href="#uae--bi">UAE &amp; BI</a> ]</code>
+<img src="./assets/connect-hub.svg" width="100%" alt="LET'S BUILD SOMETHING WORTH EXPLAINING." />
 
 <br/>
 
-<a href="#top"><code>↑ Back to Top</code></a>
+<p>
+  <a href="https://vandana-portfolio-navy.vercel.app"><img src="https://img.shields.io/badge/3D_Portfolio-vandana--portfolio--navy.vercel.app-09101F?style=for-the-badge&logo=vercel&logoColor=10B981&labelColor=050811" alt="Live Portfolio"/></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/vandana-ns/"><img src="https://img.shields.io/badge/LinkedIn-in/vandana--ns-09101F?style=for-the-badge&logo=linkedin&logoColor=F59E0B&labelColor=050811" alt="LinkedIn"/></a>
+  &nbsp;
+  <a href="https://github.com/NS-Vandana"><img src="https://img.shields.io/badge/GitHub-@NS--Vandana-09101F?style=for-the-badge&logo=github&logoColor=10B981&labelColor=050811" alt="GitHub"/></a>
+</p>
+
+<sub>© 2026 Vandana N.S • NS-Vandana</sub>
+
+<code>[ <a href="#top">↑ Back to Top</a> ]</code>
 
 </div>
-```[cite: 1, 3]
