@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="100%" role="img" aria-label="Amazon GenAI and RLHF Pipeline">
+  <rect width="960" height="500" rx="14" fill="#060913" stroke="#00F5FF" stroke-opacity="0.55" stroke-width="2"/>
+  <text x="32" y="42" fill="#00F5FF" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="13" font-weight="700">LAB-01 // GENAI &amp; RLHF DATA PIPELINE · AMAZON (2024–2025)</text>
+  <text x="32" y="76" fill="#F8FAFC" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="24" font-weight="800">Large-Scale Human-in-the-Loop &amp; Model Evaluation</text>
+
+  <rect x="32" y="108" width="212" height="122" rx="10" fill="#0B1324" stroke="#00F5FF" stroke-opacity="0.45"/>
+  <text x="48" y="156" fill="#00F5FF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="34" font-weight="900">250K+</text>
+  <text x="48" y="186" fill="#CBD5E1" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600">RLHF &amp; Fine-Tuning Points</text>
+  <text x="48" y="208" fill="#64748B" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11">5+ Product Verticals</text>
+
+  <rect x="260" y="108" width="212" height="122" rx="10" fill="#0B1324" stroke="#2DD4BF" stroke-opacity="0.45"/>
+  <text x="276" y="156" fill="#2DD4BF" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="34" font-weight="900">+40%</text>
+  <text x="276" y="186" fill="#CBD5E1" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600">GenAI Model Accuracy Gain</text>
+  <text x="276" y="208" fill="#64748B" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11">Post-Eval Calibration</text>
+
+  <rect x="488" y="108" width="212" height="122" rx="10" fill="#0B1324" stroke="#A855F7" stroke-opacity="0.45"/>
+  <text x="504" y="156" fill="#A855F7" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="34" font-weight="900">10 × 18</text>
+  <text x="504" y="186" fill="#CBD5E1" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600">Languages × Global Regions</text>
+  <text x="504" y="208" fill="#64748B" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11">-22% Rework Across Locales</text>
+
+  <rect x="716" y="108" width="212" height="122" rx="10" fill="#0B1324" stroke="#39FF88" stroke-opacity="0.45"/>
+  <text x="732" y="156" fill="#39FF88" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="34" font-weight="900">99.9%</text>
+  <text x="732" y="186" fill="#CBD5E1" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600">Pipeline Refresh Uptime</text>
+  <text x="732" y="208" fill="#64748B" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11">100+ Monthly Refreshes</text>
+
+  <rect x="32" y="254" width="896" height="214" rx="12" fill="#080E1C" stroke="#1E3A5F"/>
+  <text x="52" y="286" fill="#2DD4BF" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="12" font-weight="700">LAUNCH EVALUATION &amp; OPERATIONAL EXCELLENCE</text>
+  <text x="52" y="320" fill="#E2E8F0" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15" font-weight="700">• 30+ metric evaluations &amp; root-cause analyses achieving 95% defect traceability</text>
+  <text x="52" y="352" fill="#E2E8F0" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15" font-weight="700">• 50+ pre-launch quality gates reducing post-release production defects by 35%</text>
+  <text x="52" y="384" fill="#E2E8F0" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15" font-weight="700">• SOP redesign &amp; Change Management cutting analyst onboarding time by 30%</text>
+  <text x="52" y="416" fill="#94A3B8" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="12">COMPLIANCE: 100% adherence in secure red-data annotation &amp; evaluation workflows</text>
+</svg>

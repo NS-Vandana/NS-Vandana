@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="100%" role="img" aria-label="PwC Switzerland and BCG X Consulting Analytics">
+  <rect width="960" height="500" rx="14" fill="#060913" stroke="#A855F7" stroke-opacity="0.55" stroke-width="2"/>
+  <text x="32" y="42" fill="#A855F7" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="13" font-weight="700">LAB-02 // CONSULTING &amp; EXECUTIVE BI · PWC SWITZERLAND &amp; BCG X</text>
+  <text x="32" y="76" fill="#F8FAFC" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="24" font-weight="800">Customer Churn Intelligence &amp; Strategic Analytics</text>
+
+  <rect x="32" y="110" width="436" height="354" rx="12" fill="#0B1324" stroke="#2DD4BF" stroke-opacity="0.5"/>
+  <text x="54" y="142" fill="#2DD4BF" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="12" font-weight="700">PWC-DASHBOARD // TELECOM CHURN &amp; RETENTION</text>
+  <text x="54" y="172" fill="#F8FAFC" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="17" font-weight="700">Power BI Executive Reporting</text>
+  <text x="54" y="202" fill="#94A3B8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13">• Segmented high-churn customer cohorts for retention</text>
+  <text x="54" y="226" fill="#94A3B8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13">• Mapped usage drops &amp; dissatisfaction triggers</text>
+  <text x="54" y="250" fill="#94A3B8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13">• Built DAX KPIs &amp; Advanced Excel executive views</text>
+  <!-- Mini Bar Chart Visual -->
+  <rect x="54" y="282" width="392" height="156" rx="8" fill="#060B16" stroke="#1E3A5F"/>
+  <rect x="84" y="346" width="42" height="72" rx="4" fill="#2DD4BF"/>
+  <rect x="148" y="318" width="42" height="100" rx="4" fill="#00F5FF"/>
+  <rect x="212" y="362" width="42" height="56" rx="4" fill="#A855F7"/>
+  <rect x="276" y="302" width="42" height="116" rx="4" fill="#39FF88"/>
+  <rect x="340" y="334" width="42" height="84" rx="4" fill="#2DD4BF"/>
+
+  <rect x="492" y="110" width="436" height="354" rx="12" fill="#0B1324" stroke="#A855F7" stroke-opacity="0.5"/>
+  <text x="514" y="142" fill="#A855F7" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="12" font-weight="700">BCG-INTERNSHIP // DATA SCIENCE &amp; CONSULTING</text>
+  <text x="514" y="172" fill="#F8FAFC" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="17" font-weight="700">Python Modeling &amp; Strategy</text>
+  <text x="514" y="202" fill="#94A3B8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13">• Exploratory churn hypothesis &amp; pricing sensitivity</text>
+  <text x="514" y="226" fill="#94A3B8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13">• Feature engineering &amp; predictive modeling in Python</text>
+  <text x="514" y="250" fill="#94A3B8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13">• Client-ready business recommendations &amp; KPIs</text>
+  <!-- Mini Curve Visual -->
+  <rect x="514" y="282" width="392" height="156" rx="8" fill="#060B16" stroke="#1E3A5F"/>
+  <path d="M 538 408 Q 610 388 665 346 T 775 322 T 882 298" fill="none" stroke="#A855F7" stroke-width="3"/>
+  <circle cx="665" cy="346" r="5" fill="#00F5FF"/>
+  <circle cx="775" cy="322" r="5" fill="#39FF88"/>
+  <circle cx="882" cy="298" r="5" fill="#A855F7"/>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 215" width="100%" role="img" aria-label="VANDANA.NS — Deterministic AI &amp; Analytics Lab">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="55%" stop-color="#091122"/>
+      <stop offset="100%" stop-color="#0D0B21"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5FF"/>
+      <stop offset="50%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1A2E47" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="215" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="215" rx="16" fill="url(#grid)"/>
+  <rect x="1.5" y="1.5" width="1197" height="212" rx="15" fill="none" stroke="url(#accent)" stroke-opacity="0.6" stroke-width="1.5"/>
+
+  <!-- Futuristic HUD Corner Brackets -->
+  <path d="M 14 34 L 14 14 L 38 14" fill="none" stroke="#00F5FF" stroke-width="2.5"/>
+  <path d="M 1186 34 L 1186 14 L 1162 14" fill="none" stroke="#A855F7" stroke-width="2.5"/>
+  <path d="M 14 181 L 14 201 L 38 201" fill="none" stroke="#00F5FF" stroke-width="2.5"/>
+  <path d="M 1186 181 L 1186 201 L 1162 201" fill="none" stroke="#A855F7" stroke-width="2.5"/>
+
+  <!-- Top telemetry bar -->
+  <rect x="28" y="20" width="1144" height="34" rx="8" fill="#070D1A" stroke="#1E3A5F" stroke-width="1"/>
+  <circle cx="48" cy="37" r="5" fill="#39FF88">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="64" y="41" fill="#2DD4BF" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="12" font-weight="700" letter-spacing="1.5">SYS.BOOT // NS-VANDANA.PROFILE :: 40 REPOS INDEXED</text>
+
+  <!-- Right UAE Readiness Badge -->
+  <rect x="860" y="25" width="298" height="24" rx="12" fill="#09241D" stroke="#39FF88" stroke-opacity="0.7" stroke-width="1"/>
+  <circle cx="876" cy="37" r="4" fill="#39FF88">
+    <animate attributeName="r" values="3.5;5;3.5" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="889" y="41" fill="#39FF88" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11" font-weight="700" letter-spacing="0.8">STATUS: OPEN TO DUBAI / UAE ROLES</text>
+
+  <!-- Futuristic Vector Cyber Title: VANDANA.NS -->
+  <g>
+    <path d="M 0 0 L 11 0 L 21 34 L 31 0 L 42 0 L 26 48 L 16 48 Z" transform="translate(34,74)" fill="#F8FAFC" fill-rule="evenodd"/><path d="M 10 0 L 32 0 L 42 48 L 31 48 L 28.5 36 L 13.5 36 L 11 48 L 0 48 Z M 15.5 10 L 26.5 10 L 27.5 26 L 14.5 26 Z" transform="translate(88,74)" fill="#F8FAFC" fill-rule="evenodd"/><path d="M 0 48 L 0 0 L 11 0 L 31 30 L 31 0 L 42 0 L 42 48 L 31 48 L 11 18 L 11 48 Z" transform="translate(142,74)" fill="#F8FAFC" fill-rule="evenodd"/><path d="M 0 0 L 30 0 L 42 12 L 42 36 L 30 48 L 0 48 Z M 11 10 L 25 10 L 31 16 L 31 32 L 25 38 L 11 38 Z" transform="translate(196,74)" fill="#F8FAFC" fill-rule="evenodd"/><path d="M 10 0 L 32 0 L 42 48 L 31 48 L 28.5 36 L 13.5 36 L 11 48 L 0 48 Z M 15.5 10 L 26.5 10 L 27.5 26 L 14.5 26 Z" transform="translate(250,74)" fill="#F8FAFC" fill-rule="evenodd"/><path d="M 0 48 L 0 0 L 11 0 L 31 30 L 31 0 L 42 0 L 42 48 L 31 48 L 11 18 L 11 48 Z" transform="translate(304,74)" fill="#F8FAFC" fill-rule="evenodd"/><path d="M 10 0 L 32 0 L 42 48 L 31 48 L 28.5 36 L 13.5 36 L 11 48 L 0 48 Z M 15.5 10 L 26.5 10 L 27.5 26 L 14.5 26 Z" transform="translate(358,74)" fill="#F8FAFC" fill-rule="evenodd"/><path d="M 2 36 L 12 36 L 12 48 L 2 48 Z" transform="translate(412,74)" fill="url(#accent)" fill-rule="evenodd"/><path d="M 0 48 L 0 0 L 11 0 L 31 30 L 31 0 L 42 0 L 42 48 L 31 48 L 11 18 L 11 48 Z" transform="translate(434,74)" fill="url(#accent)" fill-rule="evenodd"/><path d="M 10 0 L 40 0 L 40 10 L 13 10 L 10 13 L 10 18 L 13 20 L 32 20 L 42 28 L 42 38 L 32 48 L 2 48 L 2 38 L 29 38 L 32 35 L 32 30 L 29 28 L 10 28 L 0 20 L 0 10 Z" transform="translate(488,74)" fill="url(#accent)" fill-rule="evenodd"/>
+  </g>
+
+  <!-- Chamfered Tech Tag Pill cleanly spaced to the right -->
+  <polygon points="578,80 912,80 924,92 924,118 566,118 566,92" fill="#0C172B" stroke="#00F5FF" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="586" y="104" fill="#00F5FF" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="13.5" font-weight="700" letter-spacing="1.4">AI  ·  ANALYTICS  ·  GUARDRAILS</text>
+
+  <!-- Right Signal Bars -->
+  <rect x="954" y="82" width="218" height="36" rx="8" fill="#081020" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="970" y="104" fill="#A855F7" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="12" font-weight="700" letter-spacing="1">ASCII_PORTRAIT // v2.0</text>
+  <circle cx="1152" cy="100" r="4" fill="#00F5FF">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.5s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Subtitle -->
+  <text x="34" y="156" fill="#CBD5E1" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="16.5" font-weight="600" letter-spacing="0.3">AI/ML &amp; BI Data Analyst (Ex-Amazon, PwC, BCG X)  ·  Executive PG in Data Science (IIIT Bangalore)</text>
+  <text x="34" y="182" fill="#94A3B8" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="12.5" letter-spacing="0.8">DETERMINISTIC AI AGENT HARNESSES  |  VERIFIABLE RAG &amp; LLM EVALS  |  POWER BI &amp; UAE N8N AUTOMATIONS</text>
+
+  <!-- Animated sweep accent line -->
+  <rect x="28" y="204" width="1144" height="3" rx="1.5" fill="#13233D"/>
+  <rect x="28" y="204" width="220" height="3" rx="1.5" fill="url(#accent)">
+    <animate attributeName="x" values="28;952;28" dur="5.5s" repeatCount="indefinite"/>
+  </rect>
+</svg>

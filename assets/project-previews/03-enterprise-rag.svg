@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="100%" role="img" aria-label="Enterprise RAG Chatbot v2 Architecture">
+  <rect width="960" height="580" rx="14" fill="#060913" stroke="#00F5FF" stroke-opacity="0.65" stroke-width="2"/>
+  <rect x="20" y="18" width="920" height="68" rx="10" fill="#0B1324" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="38" y="45" fill="#00F5FF" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="14" font-weight="700">ENTERPRISE-RAG-CHATBOT v2.0 // VERIFIABLE TEMPORAL RAG</text>
+  <text x="38" y="68" fill="#94A3B8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13">NVIDIA NIM (Nemotron) · Hybrid Qdrant (Dense + BM25) · DuckDB Temporal Lineage · JWT RBAC · RAGAS CI</text>
+  <rect x="780" y="32" width="142" height="30" rx="15" fill="#0A2824" stroke="#39FF88" stroke-width="1"/>
+  <text x="798" y="51" fill="#39FF88" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11.5" font-weight="700">★ FEATURED REPO</text>
+
+  <!-- Stage 1: Ingestion -->
+  <rect x="30" y="114" width="278" height="195" rx="12" fill="#0A1222" stroke="#2DD4BF" stroke-opacity="0.55" stroke-width="1.5"/>
+  <text x="48" y="142" fill="#2DD4BF" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="12" font-weight="700">01 // TEMPORAL INGESTION</text>
+  <text x="48" y="170" fill="#F8FAFC" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15" font-weight="700">SHA-256 Policy Diff &amp; Lineage</text>
+  <text x="48" y="196" fill="#94A3B8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5">• Auto-supersedes outdated policies</text>
+  <text x="48" y="218" fill="#94A3B8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5">• Records DeepDiff in DuckDB</text>
+  <text x="48" y="240" fill="#94A3B8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5">• Nemotron Embed + Zero-Dep BM25</text>
+  <rect x="48" y="260" width="242" height="32" rx="6" fill="#06101E" stroke="#1E3A5F"/>
+  <text x="62" y="280" fill="#00F5FF" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11">Qdrant Hybrid Vector + Lexical</text>
+
+  <!-- Arrow 1->2 -->
+  <line x1="312" y1="210" x2="340" y2="210" stroke="#00F5FF" stroke-width="2"/>
+  <circle cx="326" cy="210" r="3.5" fill="#00F5FF">
+    <animate attributeName="cx" values="312;340" dur="1.4s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Stage 2: Redacted-Aware RBAC -->
+  <rect x="342" y="114" width="278" height="195" rx="12" fill="#0A1222" stroke="#A855F7" stroke-opacity="0.6" stroke-width="1.5"/>
+  <text x="360" y="142" fill="#A855F7" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="12" font-weight="700">02 // REDACTED-AWARE RBAC</text>
+  <text x="360" y="170" fill="#F8FAFC" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15" font-weight="700">JWT Scoping + Presidio PII</text>
+  <text x="360" y="196" fill="#94A3B8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5">• Restricts HR / Finance / Exec tiers</text>
+  <text x="360" y="218" fill="#94A3B8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5">• Filters status=active &amp; tier &lt;= role</text>
+  <text x="360" y="240" fill="#94A3B8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5">• Presidio input/output PII guardrails</text>
+  <rect x="360" y="260" width="242" height="32" rx="6" fill="#06101E" stroke="#1E3A5F"/>
+  <text x="374" y="280" fill="#A855F7" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11">Zero-Silent-Drop Transparency</text>
+
+  <!-- Arrow 2->3 -->
+  <line x1="624" y1="210" x2="652" y2="210" stroke="#A855F7" stroke-width="2"/>
+  <circle cx="638" cy="210" r="3.5" fill="#A855F7">
+    <animate attributeName="cx" values="624;652" dur="1.4s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Stage 3: Verification & Cloud -->
+  <rect x="654" y="114" width="276" height="195" rx="12" fill="#0A1222" stroke="#39FF88" stroke-opacity="0.55" stroke-width="1.5"/>
+  <text x="672" y="142" fill="#39FF88" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="12" font-weight="700">03 // CRYPTO CLAIM RECEIPTS</text>
+  <text x="672" y="170" fill="#F8FAFC" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15" font-weight="700">RAGAS CI Gate + Telemetry</text>
+  <text x="672" y="196" fill="#94A3B8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5">• SHA-256 verifiable claim receipts</text>
+  <text x="672" y="218" fill="#94A3B8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5">• Golden-set RAGAS regression gate</text>
+  <text x="672" y="240" fill="#94A3B8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5">• LangSmith tracing &amp; token cost ops</text>
+  <rect x="672" y="260" width="240" height="32" rx="6" fill="#06101E" stroke="#1E3A5F"/>
+  <text x="686" y="280" fill="#39FF88" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11">Docker · K8s · Azure Bicep · CI</text>
+
+  <!-- Bottom Live Claim Receipt Console -->
+  <rect x="30" y="336" width="900" height="218" rx="12" fill="#070C18" stroke="#1E3A5F" stroke-width="1.2"/>
+  <text x="50" y="366" fill="#00F5FF" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="12" font-weight="700">VERIFIABLE RESPONSE RECEIPT // EXECUTION TRACE</text>
+  <rect x="50" y="384" width="860" height="36" rx="6" fill="#0D1629"/>
+  <text x="66" y="406" fill="#CBD5E1" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="12">QUERY: "What is the current Q4 expense reimbursement cap?"   ROLE: [finance_analyst]</text>
+  <rect x="50" y="432" width="860" height="102" rx="6" fill="#091322" stroke="#2DD4BF" stroke-opacity="0.35"/>
+  <text x="66" y="456" fill="#39FF88" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="12">[RBAC] Cleared: active policy_v2026_q4.md  |  Superseded: policy_v2024.md (quarantined)</text>
+  <text x="66" y="480" fill="#2DD4BF" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="12">[PII]  Presidio Guardrail: 0 raw tokens leaked  |  Out-of-scope check: PASS</text>
+  <text x="66" y="504" fill="#A855F7" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="12">[GATE] RAGAS Faithfulness: 0.96  |  SHA-256 Receipt: 8f4e2c19...d7a3 (VERIFIED)</text>
+</svg>

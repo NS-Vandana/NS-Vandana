@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 482" width="100%" role="img" aria-label="SEC.04 — Technology Arsenal &amp; Certifications">
+  <rect width="1200" height="482" rx="16" fill="#060913" stroke="#1A2E47" stroke-width="1.5"/>
+  <text x="32" y="38" fill="#00F5FF" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="12" font-weight="700" letter-spacing="1.6">SEC.04 // TECHNOLOGY ARSENAL</text>
+  <text x="32" y="74" fill="#F8FAFC" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="30" font-weight="800">MY TECHNICAL ARSENAL.</text>
+  <text x="32" y="96" fill="#94A3B8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5">Verified production stack across deterministic AI governance, executive BI, cloud pipelines, and certified domain practice.</text>
+  
+  <rect x="28" y="112" width="276" height="346" rx="12" fill="#0A1224" stroke="#00F5FF" stroke-opacity="0.55" stroke-width="1.3"/>
+  <text x="44" y="142" fill="#00F5FF" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11.5" font-weight="700">01 // AI, GENAI &amp; GUARDRAILS</text>
+  <line x1="44" y1="152" x2="288" y2="152" stroke="#00F5FF" stroke-opacity="0.25"/>
+  
+  <rect x="44" y="164" width="244" height="25" rx="6" fill="#060B16" stroke="#00F5FF" stroke-opacity="0.32"/>
+  <circle cx="56" cy="176.5" r="2.5" fill="#00F5FF"/>
+  <text x="68" y="180.5" fill="#E2E8F0" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">RAG &amp; Hybrid Search</text>
+  <rect x="44" y="195" width="244" height="25" rx="6" fill="#060B16" stroke="#00F5FF" stroke-opacity="0.32"/>
+  <circle cx="56" cy="207.5" r="2.5" fill="#00F5FF"/>
+  <text x="68" y="211.5" fill="#E2E8F0" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">RLHF &amp; Fine-Tuning</text>
+  <rect x="44" y="226" width="244" height="25" rx="6" fill="#060B16" stroke="#00F5FF" stroke-opacity="0.32"/>
+  <circle cx="56" cy="238.5" r="2.5" fill="#00F5FF"/>
+  <text x="68" y="242.5" fill="#E2E8F0" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">LLM Evals (RAGAS)</text>
+  <rect x="44" y="257" width="244" height="25" rx="6" fill="#060B16" stroke="#00F5FF" stroke-opacity="0.32"/>
+  <circle cx="56" cy="269.5" r="2.5" fill="#00F5FF"/>
+  <text x="68" y="273.5" fill="#E2E8F0" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">LangSmith Tracing</text>
+  <rect x="44" y="288" width="244" height="25" rx="6" fill="#060B16" stroke="#00F5FF" stroke-opacity="0.32"/>
+  <circle cx="56" cy="300.5" r="2.5" fill="#00F5FF"/>
+  <text x="68" y="304.5" fill="#E2E8F0" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">Prompt Engineering</text>
+  <rect x="44" y="319" width="244" height="25" rx="6" fill="#060B16" stroke="#00F5FF" stroke-opacity="0.32"/>
+  <circle cx="56" cy="331.5" r="2.5" fill="#00F5FF"/>
+  <text x="68" y="335.5" fill="#E2E8F0" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">HITL Workflows</text>
+  <rect x="44" y="350" width="244" height="25" rx="6" fill="#060B16" stroke="#00F5FF" stroke-opacity="0.32"/>
+  <circle cx="56" cy="362.5" r="2.5" fill="#00F5FF"/>
+  <text x="68" y="366.5" fill="#E2E8F0" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">Z3 SMT Verification</text>
+  <rect x="44" y="381" width="244" height="25" rx="6" fill="#060B16" stroke="#00F5FF" stroke-opacity="0.32"/>
+  <circle cx="56" cy="393.5" r="2.5" fill="#00F5FF"/>
+  <text x="68" y="397.5" fill="#E2E8F0" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">AST / sqlglot Gates</text>
+  <rect x="44" y="412" width="244" height="25" rx="6" fill="#060B16" stroke="#00F5FF" stroke-opacity="0.32"/>
+  <circle cx="56" cy="424.5" r="2.5" fill="#00F5FF"/>
+  <text x="68" y="428.5" fill="#E2E8F0" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">Presidio PII + PQC</text>
+  <rect x="317" y="112" width="276" height="346" rx="12" fill="#0A1224" stroke="#2DD4BF" stroke-opacity="0.55" stroke-width="1.3"/>
+  <text x="333" y="142" fill="#2DD4BF" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11.5" font-weight="700">02 // BI &amp; DATA ANALYTICS</text>
+  <line x1="333" y1="152" x2="577" y2="152" stroke="#2DD4BF" stroke-opacity="0.25"/>
+  
+  <rect x="333" y="164" width="244" height="25" rx="6" fill="#060B16" stroke="#2DD4BF" stroke-opacity="0.32"/>
+  <circle cx="345" cy="176.5" r="2.5" fill="#2DD4BF"/>
+  <text x="357" y="180.5" fill="#E2E8F0" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">Power BI (DAX)</text>
+  <rect x="333" y="195" width="244" height="25" rx="6" fill="#060B16" stroke="#2DD4BF" stroke-opacity="0.32"/>
+  <circle cx="345" cy="207.5" r="2.5" fill="#2DD4BF"/>
+  <text x="357" y="211.5" fill="#E2E8F0" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">Tableau</text>
+  <rect x="333" y="226" width="244" height="25" rx="6" fill="#060B16" stroke="#2DD4BF" stroke-opacity="0.32"/>
+  <circle cx="345" cy="238.5" r="2.5" fill="#2DD4BF"/>
+  <text x="357" y="242.5" fill="#E2E8F0" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">DuckDB Columnar SQL</text>
+  <rect x="333" y="257" width="244" height="25" rx="6" fill="#060B16" stroke="#2DD4BF" stroke-opacity="0.32"/>
+  <circle cx="345" cy="269.5" r="2.5" fill="#2DD4BF"/>
+  <text x="357" y="273.5" fill="#E2E8F0" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">MySQL &amp; PostgreSQL</text>
+  <rect x="333" y="288" width="244" height="25" rx="6" fill="#060B16" stroke="#2DD4BF" stroke-opacity="0.32"/>
+  <circle cx="345" cy="300.5" r="2.5" fill="#2DD4BF"/>
+  <text x="357" y="304.5" fill="#E2E8F0" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">Python (NumPy/Pandas)</text>
+  <rect x="333" y="319" width="244" height="25" rx="6" fill="#060B16" stroke="#2DD4BF" stroke-opacity="0.32"/>
+  <circle cx="345" cy="331.5" r="2.5" fill="#2DD4BF"/>
+  <text x="357" y="335.5" fill="#E2E8F0" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">R Programming</text>
+  <rect x="333" y="350" width="244" height="25" rx="6" fill="#060B16" stroke="#2DD4BF" stroke-opacity="0.32"/>
+  <circle cx="345" cy="362.5" r="2.5" fill="#2DD4BF"/>
+  <text x="357" y="366.5" fill="#E2E8F0" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">Advanced Excel</text>
+  <rect x="333" y="381" width="244" height="25" rx="6" fill="#060B16" stroke="#2DD4BF" stroke-opacity="0.32"/>
+  <circle cx="345" cy="393.5" r="2.5" fill="#2DD4BF"/>
+  <text x="357" y="397.5" fill="#E2E8F0" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">ETL &amp; Data Modeling</text>
+  <rect x="333" y="412" width="244" height="25" rx="6" fill="#060B16" stroke="#2DD4BF" stroke-opacity="0.32"/>
+  <circle cx="345" cy="424.5" r="2.5" fill="#2DD4BF"/>
+  <text x="357" y="428.5" fill="#E2E8F0" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">Market Basket &amp; EDA</text>
+  <rect x="606" y="112" width="276" height="346" rx="12" fill="#0A1224" stroke="#A855F7" stroke-opacity="0.55" stroke-width="1.3"/>
+  <text x="622" y="142" fill="#A855F7" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11.5" font-weight="700">03 // AGENTS, CLOUD &amp; APPS</text>
+  <line x1="622" y1="152" x2="866" y2="152" stroke="#A855F7" stroke-opacity="0.25"/>
+  
+  <rect x="622" y="164" width="244" height="25" rx="6" fill="#060B16" stroke="#A855F7" stroke-opacity="0.32"/>
+  <circle cx="634" cy="176.5" r="2.5" fill="#A855F7"/>
+  <text x="646" y="180.5" fill="#E2E8F0" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">n8n Automation</text>
+  <rect x="622" y="195" width="244" height="25" rx="6" fill="#060B16" stroke="#A855F7" stroke-opacity="0.32"/>
+  <circle cx="634" cy="207.5" r="2.5" fill="#A855F7"/>
+  <text x="646" y="211.5" fill="#E2E8F0" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">Gemini API &amp; Vision</text>
+  <rect x="622" y="226" width="244" height="25" rx="6" fill="#060B16" stroke="#A855F7" stroke-opacity="0.32"/>
+  <circle cx="634" cy="238.5" r="2.5" fill="#A855F7"/>
+  <text x="646" y="242.5" fill="#E2E8F0" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">LangChain &amp; Groq</text>
+  <rect x="622" y="257" width="244" height="25" rx="6" fill="#060B16" stroke="#A855F7" stroke-opacity="0.32"/>
+  <circle cx="634" cy="269.5" r="2.5" fill="#A855F7"/>
+  <text x="646" y="273.5" fill="#E2E8F0" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">FastAPI &amp; Streamlit</text>
+  <rect x="622" y="288" width="244" height="25" rx="6" fill="#060B16" stroke="#A855F7" stroke-opacity="0.32"/>
+  <circle cx="634" cy="300.5" r="2.5" fill="#A855F7"/>
+  <text x="646" y="304.5" fill="#E2E8F0" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">TypeScript &amp; React</text>
+  <rect x="622" y="319" width="244" height="25" rx="6" fill="#060B16" stroke="#A855F7" stroke-opacity="0.32"/>
+  <circle cx="634" cy="331.5" r="2.5" fill="#A855F7"/>
+  <text x="646" y="335.5" fill="#E2E8F0" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">Qdrant &amp; NetworkX</text>
+  <rect x="622" y="350" width="244" height="25" rx="6" fill="#060B16" stroke="#A855F7" stroke-opacity="0.32"/>
+  <circle cx="634" cy="362.5" r="2.5" fill="#A855F7"/>
+  <text x="646" y="366.5" fill="#E2E8F0" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">Supabase</text>
+  <rect x="622" y="381" width="244" height="25" rx="6" fill="#060B16" stroke="#A855F7" stroke-opacity="0.32"/>
+  <circle cx="634" cy="393.5" r="2.5" fill="#A855F7"/>
+  <text x="646" y="397.5" fill="#E2E8F0" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">Docker &amp; K8s</text>
+  <rect x="622" y="412" width="244" height="25" rx="6" fill="#060B16" stroke="#A855F7" stroke-opacity="0.32"/>
+  <circle cx="634" cy="424.5" r="2.5" fill="#A855F7"/>
+  <text x="646" y="428.5" fill="#E2E8F0" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">Azure &amp; AWS</text>
+  <rect x="895" y="112" width="276" height="346" rx="12" fill="#0A1224" stroke="#39FF88" stroke-opacity="0.55" stroke-width="1.3"/>
+  <text x="911" y="142" fill="#39FF88" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11.5" font-weight="700">04 // CREDENTIALS &amp; PRACTICE</text>
+  <line x1="911" y1="152" x2="1155" y2="152" stroke="#39FF88" stroke-opacity="0.25"/>
+  
+  <rect x="911" y="164" width="244" height="25" rx="6" fill="#060B16" stroke="#39FF88" stroke-opacity="0.32"/>
+  <circle cx="923" cy="176.5" r="2.5" fill="#39FF88"/>
+  <text x="935" y="180.5" fill="#E2E8F0" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">Google AI Professional</text>
+  <rect x="911" y="195" width="244" height="25" rx="6" fill="#060B16" stroke="#39FF88" stroke-opacity="0.32"/>
+  <circle cx="923" cy="207.5" r="2.5" fill="#39FF88"/>
+  <text x="935" y="211.5" fill="#E2E8F0" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">Dubai Future Foundation</text>
+  <rect x="911" y="226" width="244" height="25" rx="6" fill="#060B16" stroke="#39FF88" stroke-opacity="0.32"/>
+  <circle cx="923" cy="238.5" r="2.5" fill="#39FF88"/>
+  <text x="935" y="242.5" fill="#E2E8F0" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">Microsoft Power BI</text>
+  <rect x="911" y="257" width="244" height="25" rx="6" fill="#060B16" stroke="#39FF88" stroke-opacity="0.32"/>
+  <circle cx="923" cy="269.5" r="2.5" fill="#39FF88"/>
+  <text x="935" y="273.5" fill="#E2E8F0" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">AWS Cloud Practitioner</text>
+  <rect x="911" y="288" width="244" height="25" rx="6" fill="#060B16" stroke="#39FF88" stroke-opacity="0.32"/>
+  <circle cx="923" cy="300.5" r="2.5" fill="#39FF88"/>
+  <text x="935" y="304.5" fill="#E2E8F0" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">IIITB EPGDS (Data Sci)</text>
+  <rect x="911" y="319" width="244" height="25" rx="6" fill="#060B16" stroke="#39FF88" stroke-opacity="0.32"/>
+  <circle cx="923" cy="331.5" r="2.5" fill="#39FF88"/>
+  <text x="935" y="335.5" fill="#E2E8F0" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">HP LIFE Agile PM</text>
+  <rect x="911" y="350" width="244" height="25" rx="6" fill="#060B16" stroke="#39FF88" stroke-opacity="0.32"/>
+  <circle cx="923" cy="362.5" r="2.5" fill="#39FF88"/>
+  <text x="935" y="366.5" fill="#E2E8F0" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">Lean Six Sigma AI</text>
+  <rect x="911" y="381" width="244" height="25" rx="6" fill="#060B16" stroke="#39FF88" stroke-opacity="0.32"/>
+  <circle cx="923" cy="393.5" r="2.5" fill="#39FF88"/>
+  <text x="935" y="397.5" fill="#E2E8F0" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">HIPAA Compliance</text>
+  <rect x="911" y="412" width="244" height="25" rx="6" fill="#060B16" stroke="#39FF88" stroke-opacity="0.32"/>
+  <circle cx="923" cy="424.5" r="2.5" fill="#39FF88"/>
+  <text x="935" y="428.5" fill="#E2E8F0" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="11.5">Root-Cause Analysis</text>
+</svg>

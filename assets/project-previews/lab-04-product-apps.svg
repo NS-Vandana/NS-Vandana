@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="100%" role="img" aria-label="Full-Stack AI and Product Applications">
+  <rect width="960" height="500" rx="14" fill="#060913" stroke="#39FF88" stroke-opacity="0.55" stroke-width="2"/>
+  <text x="32" y="42" fill="#39FF88" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="13" font-weight="700">LAB-04 // FULL-STACK AI &amp; PRODUCT BUILDS (TYPESCRIPT &amp; PYTHON)</text>
+  <text x="32" y="76" fill="#F8FAFC" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="24" font-weight="800">Applied Assistants, FinTech &amp; Enterprise Interfaces</text>
+
+  <rect x="32" y="108" width="438" height="170" rx="10" fill="#0B1324" stroke="#00F5FF" stroke-opacity="0.45"/>
+  <text x="50" y="138" fill="#00F5FF" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="12" font-weight="700">AVNI-PERSONAL-ASSISTANT // TYPESCRIPT</text>
+  <text x="50" y="166" fill="#F8FAFC" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="17" font-weight="700">Personal Assistant &amp; Health Analyst</text>
+  <text x="50" y="196" fill="#94A3B8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13">Structured personal health tracking &amp; AI guidance</text>
+  <text x="50" y="218" fill="#94A3B8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13">designed for daily operational clarity.</text>
+
+  <rect x="490" y="108" width="438" height="170" rx="10" fill="#0B1324" stroke="#2DD4BF" stroke-opacity="0.45"/>
+  <text x="508" y="138" fill="#2DD4BF" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="12" font-weight="700">BUDGET_TRACKER_PRO // TYPESCRIPT</text>
+  <text x="508" y="166" fill="#F8FAFC" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="17" font-weight="700">Personal Finance &amp; Cashflow App</text>
+  <text x="508" y="196" fill="#94A3B8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13">Expense categorization, budget thresholds &amp;</text>
+  <text x="508" y="218" fill="#94A3B8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13">interactive spend visualizations.</text>
+
+  <rect x="32" y="296" width="438" height="170" rx="10" fill="#0B1324" stroke="#A855F7" stroke-opacity="0.45"/>
+  <text x="50" y="326" fill="#A855F7" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="12" font-weight="700">NEXUSOS-E-COMMERCE // AUTOMATION UI</text>
+  <text x="50" y="354" fill="#F8FAFC" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="17" font-weight="700">Enterprise E-Commerce Dashboard</text>
+  <text x="50" y="384" fill="#94A3B8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13">Automated order operations, fulfillment telemetry &amp;</text>
+  <text x="50" y="406" fill="#94A3B8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13">multi-channel store analytics.</text>
+
+  <rect x="490" y="296" width="438" height="170" rx="10" fill="#0B1324" stroke="#39FF88" stroke-opacity="0.45"/>
+  <text x="508" y="326" fill="#39FF88" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="12" font-weight="700">MED-SAVE-HUB // TYPESCRIPT</text>
+  <text x="508" y="354" fill="#F8FAFC" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="17" font-weight="700">Healthcare Cost &amp; Care Platform</text>
+  <text x="508" y="384" fill="#94A3B8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13">Prototyped full-stack medical savings &amp; patient</text>
+  <text x="508" y="406" fill="#94A3B8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13">accessibility workflow.</text>
+</svg>

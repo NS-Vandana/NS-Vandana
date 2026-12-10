@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="100%" role="img" aria-label="IIIT Bangalore Data Science and Big Data Projects">
+  <rect width="960" height="500" rx="14" fill="#060913" stroke="#2DD4BF" stroke-opacity="0.55" stroke-width="2"/>
+  <text x="32" y="42" fill="#2DD4BF" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="13" font-weight="700">LAB-03 // DATA SCIENCE, SQL &amp; BIG DATA · IIIT BANGALORE</text>
+  <text x="32" y="76" fill="#F8FAFC" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="24" font-weight="800">Foundational ML, Spark Recommenders &amp; Risk Analytics</text>
+
+  <rect x="32" y="108" width="438" height="170" rx="10" fill="#0B1324" stroke="#00F5FF" stroke-opacity="0.45"/>
+  <text x="50" y="138" fill="#00F5FF" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="12" font-weight="700">RECIPE-RECOMMENDER-SYSTEM</text>
+  <text x="50" y="166" fill="#F8FAFC" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="16" font-weight="700">AWS · Apache Spark · Hadoop</text>
+  <text x="50" y="194" fill="#94A3B8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13">Distributed feature engineering &amp; collaborative filtering</text>
+  <text x="50" y="216" fill="#94A3B8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13">recommender built at scale on PySpark + EMR.</text>
+
+  <rect x="490" y="108" width="438" height="170" rx="10" fill="#0B1324" stroke="#39FF88" stroke-opacity="0.45"/>
+  <text x="508" y="138" fill="#39FF88" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="12" font-weight="700">CREDIT-EXPLORATORY-DATA-ANALYSIS</text>
+  <text x="508" y="166" fill="#F8FAFC" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="16" font-weight="700">Banking &amp; Lending Risk EDA</text>
+  <text x="508" y="194" fill="#94A3B8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13">Default driver analysis &amp; customer creditworthiness</text>
+  <text x="508" y="216" fill="#94A3B8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13">patterns across historical loan portfolios.</text>
+
+  <rect x="32" y="296" width="286" height="170" rx="10" fill="#0B1324" stroke="#A855F7" stroke-opacity="0.45"/>
+  <text x="50" y="326" fill="#A855F7" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="12" font-weight="700">AIRBNB-NYC</text>
+  <text x="50" y="354" fill="#F8FAFC" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15" font-weight="700">Market &amp; Ops Presentations</text>
+  <text x="50" y="382" fill="#94A3B8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5">Dual executive decks for Ops &amp;</text>
+  <text x="50" y="402" fill="#94A3B8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5">UX leadership in NYC.</text>
+
+  <rect x="336" y="296" width="286" height="170" rx="10" fill="#0B1324" stroke="#2DD4BF" stroke-opacity="0.45"/>
+  <text x="354" y="326" fill="#2DD4BF" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="12" font-weight="700">BIKE-SHARING</text>
+  <text x="354" y="354" fill="#F8FAFC" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15" font-weight="700">Demand Forecasting Model</text>
+  <text x="354" y="382" fill="#94A3B8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5">Multiple linear regression for</text>
+  <text x="354" y="402" fill="#94A3B8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5">seasonal mobility demand.</text>
+
+  <rect x="640" y="296" width="288" height="170" rx="10" fill="#0B1324" stroke="#00F5FF" stroke-opacity="0.45"/>
+  <text x="658" y="326" fill="#00F5FF" font-family="'Consolas', 'JetBrains Mono', 'Fira Code', monospace" font-size="12" font-weight="700">RSVP-MOVIES-SQL</text>
+  <text x="658" y="354" fill="#F8FAFC" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15" font-weight="700">Production SQL Analytics</text>
+  <text x="658" y="382" fill="#94A3B8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5">Complex SQL CTEs &amp; window</text>
+  <text x="658" y="402" fill="#94A3B8" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5">functions for global release.</text>
+</svg>
